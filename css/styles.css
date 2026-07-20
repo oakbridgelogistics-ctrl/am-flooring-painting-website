@@ -148,6 +148,17 @@
   .service-card h3{font-size:15px; letter-spacing:.03em; margin-bottom:10px;}
   .service-card p{font-size:14px; color:var(--slate);}
 
+  /* ===== Services (detailed) ===== */
+  .service-detail-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line); border:1px solid var(--line);}
+  .service-detail-card{background:var(--paper-dim); padding:44px 40px; transition:background .2s ease;}
+  .service-detail-card:hover{background:var(--white);}
+  .service-detail-card svg.icon{width:34px; height:34px; stroke:var(--gold-deep); margin-bottom:20px;}
+  .service-detail-card h3{font-size:19px; letter-spacing:.02em; margin-bottom:12px;}
+  .service-detail-card > p{font-size:15px; color:var(--slate); margin-bottom:20px; line-height:1.6;}
+  .service-detail-card ul{list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:11px;}
+  .service-detail-card li{display:flex; align-items:flex-start; gap:10px; font-size:14px; color:var(--ink);}
+  .service-detail-card li svg{width:15px; height:15px; stroke:var(--gold-deep); flex-shrink:0; margin-top:3px;}
+
   /* ===== About ===== */
   .about-grid{display:grid; grid-template-columns:1fr 1fr; gap:0; align-items:stretch;}
   .about-panel{
@@ -271,6 +282,7 @@
     .menu-toggle{display:block;}
     .header-phone span.label-txt{display:none;}
     .service-grid{grid-template-columns:repeat(2,1fr);}
+    .service-detail-grid{grid-template-columns:1fr;}
     .about-grid{grid-template-columns:1fr;}
     .about-images{grid-template-columns:1fr 1fr;}
     .project-grid{grid-template-columns:1fr 1fr;}
